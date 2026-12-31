@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="55%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <circle cx="1050" cy="40" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="90" cy="280" r="160" fill="#ffffff" opacity="0.10"/>
+  <text x="600" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="bold" fill="#ffffff" text-anchor="middle">Keesari Sriram</text>
+  <text x="600" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#e0e7ff" text-anchor="middle">Computer Science (AI &amp; ML) Student | Java &amp; Web Developer</text>
+  <text x="600" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#c7d2fe" text-anchor="middle">Warangal, Telangana, India</text>
+</svg>

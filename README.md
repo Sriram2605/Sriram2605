@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,9333ea,06b6d4&height=200&section=header&text=Keesari%20Sriram&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Computer%20Science%20(AI%20%26%20ML)%20Student%20%7C%20Java%20%26%20Web%20Developer&descAlignY=58&descSize=16" alt="Header" />
+  <img src="./banner.svg" alt="Keesari Sriram" width="100%" />
 </div>
 
 <div align="center">

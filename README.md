@@ -3,9 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=600&color=6366F1&center=true&vCenter=true&width=560&lines=Java+Developer;Web+Developer;Building+Real-World+Projects;Open+to+Learning+%26+Collaborating" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=600&color=6366F1&center=true&vCenter=true&width=560&lines=Java+Developer;Web+Developer;Building+Real-World+Projects;Open+to+Learning+%26+Collaborating" alt="Typing animation" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=600&color=6366F1&center=true&vCenter=true&width=560&lines=Java+Developer;Web+Developer;Building+Real-World+Projects;Open+to+Learning+%26+Collaborating" alt="Typing animation" />
 </div>
 
 <div align="center">
@@ -13,6 +11,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaboration-2ea44f?style=for-the-badge" alt="Open to opportunities" />
+  <a href="https://github.com/Sriram2605?tab=followers" target="_blank">
+    <img src="https://img.shields.io/github/followers/Sriram2605?style=for-the-badge&label=Followers&logo=github" alt="Followers" />
+  </a>
 </div>
 
 ---
@@ -48,12 +49,7 @@ Web development projects including a personal portfolio, weather app, landing pa
 ### ☕ [javaSessionPrograms](https://github.com/Sriram2605/javaSessionPrograms)
 Java practice programs covering core concepts and fundamentals — building strong foundations in Java programming.
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sriram2605&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram2605&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
+## 📊 My GitHub Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Sriram2605&theme=tokyonight&hide_border=true" alt="GitHub streak" />

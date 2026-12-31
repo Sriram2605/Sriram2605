@@ -69,23 +69,7 @@ Java practice programs covering core concepts and fundamentals — building stro
 <div align="center">
   <i>⭐ Thanks for visiting my profile — feel free to explore my repositories and connect with me!</i>
 </div>
-<div align="center">
-  <img src="./banner.svg" alt="Keesari Sriram" width="100%" />
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=600&color=6366F1&center=true&vCenter=true&width=560&lines=Java+Developer;Web+Developer;Building+Real-World+Projects;Open+to+Learning+%26+Collaborating" alt="Typing animation" />
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/keesari-sriram-127b08258/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaboration-2ea44f?style=for-the-badge" alt="Open to opportunities" />
-  <a href="https://github.com/Sriram2605?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/Sriram2605?style=for-the-badge&label=Followers&logo=github" alt="Followers" />
-  </a>
-</div>
 
 ---
 
